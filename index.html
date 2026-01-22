@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>3D Renderer Prototype</title>
+  <link href="styles.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+
+  <h1>3D Renderer Prototype</h1>
+
+  <div id="main-content">
+    <div id="text-holder">
+
+      <h2>Controls</h2>
+      <p>First control set is recommended</p>
+      <ul>
+        <li>W or ↑ to move forward</li>
+        <li>S or ↓ to move backward</li>
+        <li>A or ← to rotate left</li>
+        <li>D or → to rotate right</li>
+        <li>Space or right control to jump</li>
+      </ul>
+
+      <h2>Objective</h2>
+      <p>By moving, rotating, and jumping, traverse the floating platforms to reach the goal, a floating gold cube.</p>
+
+      <h2>About</h2>
+      <p>
+        This is a prototype for a 3D renderer using exclusively JavaScript with the HTML canvas.
+        The program renders a 3D scene, but also simulates gravity and collisions.
+        Due to the complexity of the simulation, the game itself is a bare-bones prototype.
+        However, the game does demonstrate the capabilities of the renderer.
+      </p>
+
+    </div>
+
+    <!-- The whole game is rendered in this element using JavaScript -->
+    <canvas width="500" height="500"></canvas>
+
+  </div>
+
+  <!-- This script runs the game, and imports other scripts as modules -->
+  <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
